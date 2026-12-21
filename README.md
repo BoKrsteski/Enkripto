@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="greenman_GUI/data/icons/greenman.png" width="120" alt="Greenman">
+  <img src="Enkripto.png" width="120" alt="Greenman">
 </p>
 <h1 align ="center">Enkripto</h1>
 

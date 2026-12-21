@@ -18,7 +18,7 @@ Enkripto is also designed to work completely locally. No internet connection is 
 </picture>
 </a>
 
-<p align="center">SonGuessr is made by <strong>Humans</strong>, and not by a generative AI.</p>
+<p align="center">Enkripto is made by <strong>Humans</strong>, and not by a generative AI.</p>
 
 ---
 

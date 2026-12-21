@@ -3,7 +3,9 @@
 </p>
 <h1 align ="center">Enkripto</h1>
 
-Enkripto is an encryption project based around one main idea: randomness.
+<p align="center">Enkripto is an encryption project that utilizes randomness to generate its schemes. it doesn't rely on one simple pattern of encryption but rather generates a new one for each user. The cool thing is that you can always easily regenerate schemes, package them in seeds, and share them easily within an .enk file!</p>
+
+<p align="center*><strong>start enkripting!<strong></p>
 
 Instead of using one fixed encryption scheme for everyone, Enkripto uses randomly generated data to create an individual scheme for each setup. The main idea behind the project is to explore what happens when randomness becomes a much bigger part of the encryption process.
 

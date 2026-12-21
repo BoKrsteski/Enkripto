@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Enkripto.png" width="120" alt="Enkripto">
+  <img src="icon.png" width="120" alt="Enkripto">
 </p>
 <h1 align ="center">Enkripto</h1>
 

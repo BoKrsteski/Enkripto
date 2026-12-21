@@ -3,7 +3,7 @@
 </p>
 <h1 align ="center">Enkripto</h1>
 
-<p align="center">Enkripto is an encryption project that utilizes randomness to generate its schemes. it doesn't rely on one simple pattern of encryption but rather generates a new one for each user. The cool thing is that you can always easily regenerate schemes, package them in seeds, and share them easily within an .enk file!<br>Enkripto also runs entirely offline and at no point communicates with a server. If you love safety and lightweightnesy, Enkripto:
+<p align="center">Enkripto is an encryption project that utilizes randomness to generate its schemes.<br><br> it doesn't rely on one simple pattern of encryption but rather generates a new one for each user. The cool thing is that you can always easily regenerate schemes, package them in seeds, and share them easily within an .enk file!<br><br>Enkripto also runs entirely offline and at no point communicates with a server. If you love safety and lightweightnesy, Enkripto:
 's gonna be your go-to!</p>
 
 <p align="center"><strong>start enkripting!<strong></p>

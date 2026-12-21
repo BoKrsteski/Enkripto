@@ -6,6 +6,23 @@ Instead of using one fixed encryption scheme for everyone, Enkripto uses randoml
 
 Enkripto is also designed to work completely locally. No internet connection is required for the actual encryption or decryption process.
 
+***
+
+## Disclaimer
+
+<a href="https://by-human.net/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://by-human.net/transparent-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://by-human.net/transparent-dark.svg">
+  <img height="96" align="right" alt="Made by humand, not by gen AI badge" src="https://by-human.net/transparent-light.svg">
+</picture>
+</a>
+
+<p align="center">SonGuessr is made by <strong>Humans</strong>, and not by a generative AI.</p>
+
+---
+
+
 ## How Enkripto Works
 
 Enkripto uses a Seed as the input for generating and reconstructing its encryption scheme.
